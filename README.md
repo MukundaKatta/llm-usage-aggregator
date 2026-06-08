@@ -48,6 +48,27 @@ print(agg.summary())            # full breakdown with by_label
 | `.samples()` | Copy of all recorded `UsageSample` objects |
 | `.reset()` | Clear all data |
 
+## Development
+
+The package is fully type-hinted and ships a `py.typed` marker, so type
+checkers (mypy, pyright) pick up its types automatically when it is installed.
+
+### Running the tests
+
+The test suite uses only the Python standard library (`unittest`) — no
+third-party packages are required to run it. From the repository root:
+
+```bash
+python -m unittest discover -s tests
+```
+
+### Linting
+
+```bash
+pip install -e ".[dev]"
+ruff check src tests
+```
+
 ## License
 
 MIT

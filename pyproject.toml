@@ -11,8 +11,10 @@ license = { file = "LICENSE" }
 requires-python = ">=3.9"
 dependencies = []
 
+# The test suite uses only the standard library (``unittest``), so it has no
+# runtime test dependencies. Run it with: python -m unittest discover -s tests
 [project.optional-dependencies]
-dev = ["pytest>=7", "ruff>=0.4"]
+dev = ["ruff>=0.4"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/llm_usage_aggregator"]
